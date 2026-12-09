@@ -1,20 +1,46 @@
-# Naveen Kumar
 
-### Frontend Developer · React.js · Next.js · TypeScript
+<!--
+  GitHub Profile README
+  Profile: naveenkumar13-gif
+  Theme: Graphite / Charcoal / Orange
+-->
 
-Building modern web experiences with clean architecture, thoughtful UI, and maintainable frontend systems.
+<div align="center">
 
-<p align="center">
+  <!-- Animated Hero -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=900&color=FC8A06&center=true&vCenter=true&width=700&height=70&lines=Hey%2C+I'm+Naveen+Kumar;Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+thoughtful+web+experiences"
+    alt="Animated introduction"
+  />
+
+  <br/>
+
+  <p>
+    <strong>Frontend Developer</strong>
+    <br/>
+    React.js · Next.js · TypeScript
+  </p>
+
+  <p>
+    Building modern web experiences with clean architecture,
+    thoughtful UI, and maintainable frontend systems.
+  </p>
+
+  <br/>
+
   <a href="https://nk-wireframe.lovable.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-FC8A06?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-FC8A06?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/naveen-kumar-6776b4331/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-242832?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
   </a>
+  &nbsp;
   <a href="mailto:naveenkumarofficial1316@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-242832?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
   </a>
-</p>
+
+</div>
 
 ---
 
@@ -36,42 +62,122 @@ I care about the details behind a good frontend experience: component structure,
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
-</p>
+### Frontend Engineering
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=redux,supabase,mongodb,nodejs,express" alt="Redux, Supabase, MongoDB, Node.js, Express" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code, Vercel" />
-</p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,tailwind&theme=dark" alt="HTML CSS JavaScript TypeScript React Next.js Tailwind CSS"/>
+
+</div>
 
 ### UI & Component Libraries
 
-`Ant Design` · `Shadcn UI` · `Tailwind CSS`
+<div align="center">
 
-### State & Data Management
+  <a href="https://ant.design/" title="Ant Design">
+    <img src="https://cdn.simpleicons.org/antdesign/0170FE" width="48" height="48" alt="Ant Design"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://ui.shadcn.com/" title="shadcn/ui">
+    <img src="https://cdn.simpleicons.org/shadcn/FFFFFF" width="48" height="48" alt="shadcn/ui"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://tailwindcss.com/" title="Tailwind CSS">
+    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="48" height="48" alt="Tailwind CSS"/>
+  </a>
 
-`Zustand` · `Redux Toolkit` · `TanStack Query` · `Axios`
+  <br/>
 
-### Animation & Visualization
+  <sub>Ant Design · shadcn/ui · Tailwind CSS</sub>
 
-`Framer Motion` · `AOS` · `Recharts` · `Chart.js`
+</div>
+
+### State Management & Data Fetching
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=redux&theme=dark" width="48" alt="Redux"/>
+
+  &nbsp;&nbsp;&nbsp;
+
+  <img src="https://cdn.simpleicons.org/zustand/FFFFFF" width="48" height="48" alt="Zustand"/>
+
+  &nbsp;&nbsp;&nbsp;
+
+  <img src="https://cdn.simpleicons.org/reactquery/FF4154" width="48" height="48" alt="TanStack Query"/>
+
+  &nbsp;&nbsp;&nbsp;
+
+  <img src="https://cdn.simpleicons.org/axios/5A29E4" width="48" height="48" alt="Axios"/>
+
+  <br/>
+
+  <sub>Zustand · Redux Toolkit · TanStack Query · Axios</sub>
+
+</div>
+
+### Backend & Database
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=supabase,mongodb,nodejs,express&theme=dark" alt="Supabase MongoDB Node.js Express"/>
+
+  <br/>
+
+  <sub>Supabase · MongoDB · Node.js · Express.js</sub>
+
+</div>
+
+### Animation & Data Visualization
+
+<div align="center">
+
+  <a href="https://www.framer.com/motion/" title="Framer Motion">
+    <img src="https://cdn.simpleicons.org/framer/FFFFFF" width="48" height="48" alt="Framer Motion"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://michalsnik.github.io/aos/" title="AOS">
+    <img src="https://cdn.simpleicons.org/aos/FFFFFF" width="48" height="48" alt="AOS"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://recharts.org/" title="Recharts">
+    <img src="https://cdn.simpleicons.org/recharts/22B5BF" width="48" height="48" alt="Recharts"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.chartjs.org/" title="Chart.js">
+    <img src="https://cdn.simpleicons.org/chartdotjs/FF6384" width="48" height="48" alt="Chart.js"/>
+  </a>
+
+  <br/>
+
+  <sub>Framer Motion · AOS · Recharts · Chart.js</sub>
+
+</div>
+
+### Tools & Platforms
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Git GitHub VS Code Vercel"/>
+
+</div>
 
 ---
 
 ## Technical Focus
 
-| Area | Focus |
-|---|---|
-| Frontend Engineering | Reusable components, modular architecture, maintainable React applications |
-| UI Engineering | Responsive interfaces, component libraries, design systems |
-| State & Data | Application state, asynchronous data, API workflows |
-| Integration | REST APIs, authentication flows, backend services |
-| Performance | Rendering efficiency, loading strategies, user experience |
-| Product Development | SaaS dashboards, business workflows, data-driven interfaces |
+<div align="center">
+
+| Engineering Area | Focus |
+|:---|:---|
+| Frontend Architecture | Reusable components and maintainable React applications |
+| UI Engineering | Responsive interfaces and component-driven design |
+| State & Data | Application state and asynchronous API workflows |
+| API Integration | REST APIs and backend service integration |
+| Performance | Rendering efficiency and user experience |
+| Product Development | SaaS dashboards and business workflows |
+
+</div>
 
 ---
 
@@ -89,25 +195,30 @@ Worked on dashboard and project-management interfaces, focusing on usable layout
 
 Worked with Next.js and Supabase on document-management application workflows.
 
-> These are professional contributions to company projects. Their source repositories are not publicly linked because they were developed under company GitHub access.
+<sub>These are professional contributions to company projects. Their source repositories are not publicly linked because they were developed under company GitHub access.</sub>
 
 ---
 
 ## Personal Portfolio
 
-<p align="center">
-  <a href="https://nk-wireframe.lovable.app/">
-    <img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-FC8A06?style=for-the-badge&logo=vercel&logoColor=white" alt="View my portfolio" />
-  </a>
-</p>
+<div align="center">
 
-My portfolio brings together my projects, frontend work, and development journey.
+  <a href="https://nk-wireframe.lovable.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-FC8A06?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"/>
+  </a>
+
+  <br/><br/>
+
+  My portfolio brings together my projects, frontend work,
+  and development journey.
+
+</div>
 
 ---
 
 ## Engineering Principles
 
-- Build components that are reusable without becoming unnecessarily abstract.
+- Build reusable components without unnecessary abstraction.
 - Keep UI logic organized and maintainable.
 - Make loading, error, and empty states part of the user experience.
 - Prefer clear code and practical solutions over unnecessary complexity.
@@ -115,18 +226,22 @@ My portfolio brings together my projects, frontend work, and development journey
 
 ---
 
-## Connect
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/naveenkumar13-gif">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/naveen-kumar-6776b4331/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://nk-wireframe.lovable.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:naveenkumarofficial1316@gmail.com">Email</a>
-</p>
+  <a href="https://github.com/naveenkumar13-gif">
+    <img src="https://img.shields.io/badge/GITHUB-242832?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/naveen-kumar-6776b4331/">
+    <img src="https://img.shields.io/badge/LINKEDIN-242832?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://nk-wireframe.lovable.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-242832?style=for-the-badge&logo=vercel&logoColor=FC8A06" alt="Portfolio"/>
+  </a>
 
-<p align="center">
-  <i>Design thoughtfully. Build deliberately. Keep improving.</i>
-</p>
+  <br/><br/>
+
+  <sub>Design thoughtfully. Build deliberately. Keep improving.</sub>
+
+</div>
